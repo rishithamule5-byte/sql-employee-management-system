@@ -21,4 +21,4 @@ A database project developed using MySQL to manage employee records.
 - SUBQUERIES
 
 ## Author
-Rishitha Mule
+Rishitha Muler
